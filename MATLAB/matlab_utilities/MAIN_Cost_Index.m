@@ -9,7 +9,7 @@ run Globals
 % Load the aircraft model for a B737-800
 aircraft='B738';
 %aircraft='A20N';
-[ac] = LoadAircraftBADA(['../BADA_3.14/bada_314_96b6f733f5b65f32a5e7/',aircraft,'__.OPF']);
+ac = LoadAircraftBADA(['BADA_3.14/bada_314_96b6f733f5b65f32a5e7/', aircraft, '__.OPF']);
 
 fprintf('%s ref. weight %.3f Tonnes \n', aircraft, ac.mass.m_ref*G_CONST/10^3);
 fprintf("%s Vref=%g knots, ",aircraft, ac.aero.landing.Vstall*1.3+5);

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>EGCC_SANBA1R.kml</name>
+<Style id="inline0">
+	<LineStyle>
+		<color>ff0000ff</color>
+		<width>3</width>
+	</LineStyle>
+	<IconStyle>
+		<scale>0</scale>
+		<Icon><href>http://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon>
+	</IconStyle>
+	<LabelStyle>
+		<color>ffffffff</color>
+		<scale>1</scale>
+	</LabelStyle>
+</Style>
+<Style id="inline1">
+	<LineStyle>
+		<color>ff0000ff</color>
+		<width>3</width>
+	</LineStyle>
+	<IconStyle>
+		<scale>0.6</scale>
+		<Icon><href>http://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon>
+	</IconStyle>
+	<LabelStyle>
+		<color>ffffffff</color>
+		<scale>0.8</scale>
+	</LabelStyle>
+</Style>
+<Placemark>
+	<name>SID</name>
+	<styleUrl>#inline0</styleUrl>
+	<MultiGeometry>
+		<Point>
+			<altitudeMode>clampToGround</altitudeMode>
+			<coordinates>-2.448130,53.317070,0.000000</coordinates>
+		</Point>
+		<LineString>
+			<extrude>0</extrude>
+			<tessellate>1</tessellate>
+			<altitudeMode>clampToGround</altitudeMode>
+			<coordinates>
+			-2.301933,53.340703,0.000000 
+			-2.329116,53.326918,0.000000 
+			-2.352792,53.323106,0.000000 
+			-2.392308,53.326894,0.000000 
+			-2.428842,53.324209,0.000000 
+			-2.448230,53.316970,0.000000 
+			-2.459262,53.307556,0.000000 
+			-2.464023,53.296938,0.000000 
+			-2.463483,53.290784,0.000000 
+			-2.450556,53.271944,0.000000 
+			-2.396501,53.211050,0.000000 
+			-2.334167,53.139444,0.000000 
+			</coordinates>
+		</LineString>
+	</MultiGeometry>
+</Placemark>
+<Placemark>
+	<name>EGCC</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.301933,53.340703,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>MCT D3</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.329116,53.326918,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux1</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.352792,53.323106,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>MCT D5</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.392308,53.326894,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux2</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.428842,53.324209,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux3</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.448230,53.316970,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux4</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.459262,53.307556,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux5</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.464023,53.296938,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux6</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.463483,53.290784,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>TABLY</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.450556,53.271944,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>HON D58</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.396501,53.211050,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>SANBA</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>-2.334167,53.139444,0.000000 </coordinates>
+	</Point>
+</Placemark>
+</Document>
+</kml>

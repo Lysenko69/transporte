@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>IAC_ILS_Z_RWY_06L.kml</name>
+<Style id="inline0">
+	<LineStyle>
+		<color>ff0000ff</color>
+		<width>3</width>
+	</LineStyle>
+	<IconStyle>
+		<scale>0</scale>
+		<Icon><href>http://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon>
+	</IconStyle>
+	<LabelStyle>
+		<color>ffffffff</color>
+		<scale>1</scale>
+	</LabelStyle>
+</Style>
+<Style id="inline1">
+	<LineStyle>
+		<color>ff0000ff</color>
+		<width>3</width>
+	</LineStyle>
+	<IconStyle>
+		<scale>0.6</scale>
+		<Icon><href>http://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon>
+	</IconStyle>
+	<LabelStyle>
+		<color>ffffffff</color>
+		<scale>0.8</scale>
+	</LabelStyle>
+</Style>
+<Placemark>
+	<name>IAC_ILS_Z</name>
+	<styleUrl>#inline0</styleUrl>
+	<MultiGeometry>
+		<Point>
+			<altitudeMode>clampToGround</altitudeMode>
+			<coordinates>2.545572,39.468822,0.000000</coordinates>
+		</Point>
+		<LineString>
+			<extrude>0</extrude>
+			<tessellate>1</tessellate>
+			<altitudeMode>clampToGround</altitudeMode>
+			<coordinates>
+			2.395861,39.549444,0.000000 
+			2.432370,39.509207,0.000000 
+			2.469918,39.469722,0.000000 
+			2.483568,39.460479,0.000000 
+			2.510430,39.457042,0.000000 
+			2.545472,39.468722,0.000000 
+			2.617778,39.503111,0.000000 
+			2.710736,39.547153,0.000000 
+			2.746667,39.564722,0.000000 
+			2.820349,39.676000,0.000000 
+			3.001535,39.691077,0.000000 
+			</coordinates>
+		</LineString>
+	</MultiGeometry>
+</Placemark>
+<Placemark>
+	<name>ANDRAITX (IAF)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.395861,39.549444,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux1</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.432370,39.509207,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux2</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.469918,39.469722,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux3</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.483568,39.460479,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux4</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.510430,39.457042,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>FOLNI (IF)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.545472,39.468722,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>(FAP)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.617778,39.503111,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>LEPA_06L (THR)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.710736,39.547153,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>JOA (Frustr.)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.746667,39.564722,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>JOA_D7.5 (Frustr.)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.820349,39.676000,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>CDP_D20 (Frustr.)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>3.001535,39.691077,0.000000 </coordinates>
+	</Point>
+</Placemark>
+</Document>
+</kml>

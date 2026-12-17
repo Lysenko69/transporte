@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>IAC_VOR_RWY_06L.kml</name>
+<Style id="inline0">
+	<LineStyle>
+		<color>ff0000ff</color>
+		<width>3</width>
+	</LineStyle>
+	<IconStyle>
+		<scale>0</scale>
+		<Icon><href>http://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon>
+	</IconStyle>
+	<LabelStyle>
+		<color>ffffffff</color>
+		<scale>1</scale>
+	</LabelStyle>
+</Style>
+<Style id="inline1">
+	<LineStyle>
+		<color>ff0000ff</color>
+		<width>3</width>
+	</LineStyle>
+	<IconStyle>
+		<scale>0.6</scale>
+		<Icon><href>http://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon>
+	</IconStyle>
+	<LabelStyle>
+		<color>ffffffff</color>
+		<scale>0.8</scale>
+	</LabelStyle>
+</Style>
+<Placemark>
+	<name>IAC_VOR</name>
+	<styleUrl>#inline0</styleUrl>
+	<MultiGeometry>
+		<Point>
+			<altitudeMode>clampToGround</altitudeMode>
+			<coordinates>2.545961,39.467378,0.000000</coordinates>
+		</Point>
+		<LineString>
+			<extrude>0</extrude>
+			<tessellate>1</tessellate>
+			<altitudeMode>clampToGround</altitudeMode>
+			<coordinates>
+			2.395861,39.549444,0.000000 
+			2.433595,39.508093,0.000000 
+			2.468974,39.468499,0.000000 
+			2.484043,39.459772,0.000000 
+			2.508020,39.454634,0.000000 
+			2.545861,39.467278,0.000000 
+			2.637139,39.511639,0.000000 
+			2.691833,39.538139,0.000000 
+			2.710736,39.547153,0.000000 
+			2.746667,39.564722,0.000000 
+			2.820349,39.676000,0.000000 
+			3.001535,39.691077,0.000000 
+			</coordinates>
+		</LineString>
+	</MultiGeometry>
+</Placemark>
+<Placemark>
+	<name>ANDRAITX (IAF)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.395861,39.549444,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux1</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.433595,39.508093,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux2</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.468974,39.468499,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux3</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.484043,39.459772,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>Aux4</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.508020,39.454634,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>IF (11 DME JOA)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.545861,39.467278,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>FAF (6 DME JOA)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.637139,39.511639,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>MAPT (3 DME JOA)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.691833,39.538139,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>LEPA_06L (THR)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.710736,39.547153,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>JOA (Frustr.)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.746667,39.564722,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>JOA_D7.5 (Frustr.)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>2.820349,39.676000,0.000000 </coordinates>
+	</Point>
+</Placemark>
+<Placemark>
+	<name>CDP_D20 (Frustr.)</name>
+	<styleUrl>inline1</styleUrl>
+	<Point>
+		<altitudeMode>clampToGround</altitudeMode>
+		<coordinates>3.001535,39.691077,0.000000 </coordinates>
+	</Point>
+</Placemark>
+</Document>
+</kml>
